@@ -1,0 +1,210 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ca3e6d; /* Rosa para el fondo */
+  color: #000000; /* Negro para el texto */
+}
+
+header {
+  background-color: #ca3e6d; /* Magenta */
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  margin: 2;
+}
+ 
+#contador {
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+#tiempo {
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: 200px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 10px;
+  text-align: center;
+}
+
+header p {
+  margin: 8px 0 12px 0;
+}
+
+.carrusel {
+    width: 100%;
+    height: 350px; /* 🔹 Cambia esta altura para hacerlo más delgado o más alto */
+    overflow: hidden; /* Oculta lo que se salga */
+    position: relative;
+}
+
+.carrusel .imagenes {
+    display: flex;
+    width: 300%; /* 100% por cada imagen */
+    animation: deslizar 12s infinite linear;
+}
+
+.carrusel img {
+    width: 100vw; /* Ocupa todo el ancho de la ventana */
+    height: 350px; /* 🔹 Igual que arriba */
+    object-fit: cover; /* Corta la imagen para que se vea bien */
+}
+
+/* Animación */
+@keyframes deslizar {
+    0% { transform: translateX(0); }
+    33% { transform: translateX(-40%); }
+    66% { transform: translateX(-70%); }
+    100% { transform: translateX(0); }
+}
+
+/* Navegación */
+nav {
+  background-color: white;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+ 
+nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+ 
+nav ul li a:hover {
+  text-decoration: underline;
+}
+ 
+/* Contenido principal */
+main {
+  padding: 20px;
+  background-color: #99bda4; /* rosa claro */
+}
+ /* Secciones */
+section {
+  margin-bottom: 30px;
+  padding: 20px;
+  border-left: 10px solid #36724f;
+  background-color: white;
+}
+ 
+/* Aside */
+aside {
+  background-color: #ca3e6d; /* Rosa para el fondo */
+  padding: 15px;
+  margin: 20px;
+  border: 2px solid #dd4e9f;
+  border-radius: 10px;
+}
+ 
+aside h3 {
+  color: #ffdae6; /* Verde fuerte */
+}
+ 
+aside p {
+  color:#ffdae6
+}
+
+aside {
+    text-align: center;
+}
+aside img {
+    width: auto;
+    height: auto;
+}
+
+/* Pie de página */
+footer {
+  background-color: #36644d; /* Verde oscuro */
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.formulario {
+    width: 100%;
+    max-width: 400px; 
+    margin: 20px auto;
+    padding: 20px;
+    background: #f7f7f7;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(177, 46, 107, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.formulario h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.formulario label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #f06bae;
+    font-size: 14px;
+}
+
+.formulario button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background: #ff68b4; /* rojo navideño */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background: #992e69;
+}
+ 
+.snowflake {
+    position: fixed;
+    top: -10px;
+    color: white;
+    pointer-events: none;
+    animation-name: caer;
+    animation-timing-function: linear;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(100vh);
+    }
+}
